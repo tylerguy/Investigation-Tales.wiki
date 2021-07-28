@@ -1,0 +1,4 @@
+The main goal of the game is to look for clues and move the objects in the house, which will reveal information about how the ghost died. 
+The game will feature you as the player, and you are able to move objects and interact with objects to investigate. The player will have to use a torch to navigate dark areas, but also to turn on the generator at the start of the game.
+
+The ghost at random points can interact with objects while the player isn’t looking, which may help the player find the necessary rooms to find the clues in. This could be done in the form of a picture taken in a specific room, or the object that has been moved being placed in another room. Sometimes clues could also be misleading, meaning the player has to have a good knowledge of the map, or gain a sense on whether or not the clue could be misleading to the story. 
